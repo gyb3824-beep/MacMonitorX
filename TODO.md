@@ -9,7 +9,7 @@
 - [x] Generate `PROJECT_PROGRESS.md`.
 - [x] Generate `NEXT_TASK.md`.
 - [x] Verify scaffold.
-- [ ] Commit Phase 0.
+- [x] Commit Phase 0.
 
 ## Phase 1: MVP Menu Bar App
 
