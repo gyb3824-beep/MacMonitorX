@@ -63,6 +63,24 @@ cd MacMonitorX
 
 For the best development experience, open the package in Xcode on macOS 14 or newer and run the `MacMonitorX` executable target.
 
+## Start Automatically At Login
+
+During the source-first stage, install a user LaunchAgent:
+
+```bash
+./scripts/install_launch_agent.sh
+```
+
+This builds `.build/MacMonitorX.app`, writes `~/Library/LaunchAgents/com.gyb3824.MacMonitorX.plist`, and starts the app. After that, MacMonitorX opens automatically when you log in to macOS.
+
+To remove auto-start:
+
+```bash
+./scripts/uninstall_launch_agent.sh
+```
+
+This local LaunchAgent approach is intended for source installs. A future signed release can use the native macOS Login Items API.
+
 ## Build From Source
 
 Requirements:
@@ -79,6 +97,7 @@ Commands:
 ./scripts/test.sh
 ./scripts/release_check.sh
 ./scripts/package_app.sh release
+./scripts/install_launch_agent.sh
 ```
 
 This repository uses `MacMonitorXChecks`, a portable executable check target, because some Command Line Tools environments do not expose `XCTest` or Swift `Testing`.
