@@ -13,10 +13,10 @@
 
 ## Phase 1: MVP Menu Bar App
 
-- [ ] Create runnable menu bar app.
-- [ ] Show CPU, memory, disk, and network in menu bar.
-- [ ] Show dashboard on click.
-- [ ] Verify build.
+- [x] Create runnable menu bar app.
+- [x] Show CPU, memory, disk, and network in menu bar.
+- [x] Show dashboard on click.
+- [x] Verify build.
 - [ ] Commit `feat: initial menu bar MVP`.
 
 ## Phase 2: System Monitors

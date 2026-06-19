@@ -2,10 +2,14 @@ import SwiftUI
 
 @main
 struct MacMonitorXApp: App {
+    @StateObject private var store = MonitoringStore()
+
     var body: some Scene {
-        MenuBarExtra("MacMonitorX", systemImage: "waveform.path.ecg") {
-            Text("MacMonitorX project scaffold")
-                .padding()
+        MenuBarExtra {
+            DashboardView()
+                .environmentObject(store)
+        } label: {
+            MenuBarLabelView(snapshot: store.snapshot)
         }
         .menuBarExtraStyle(.window)
     }

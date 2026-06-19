@@ -2,13 +2,17 @@
 
 ## Resume Point
 
-Start Phase 1 by replacing the scaffold menu item with a live menu bar summary and dashboard shell.
+Start Phase 2 by hardening monitor modules and adding deterministic checks around formatting and monitor output invariants.
 
 ## Files To Check
 
 - `Package.swift`
-- `MacMonitorX/App/MacMonitorXApp.swift`
-- `MacMonitorX/Models/AppInfo.swift`
+- `MacMonitorX/Monitors/CPUMonitor.swift`
+- `MacMonitorX/Monitors/MemoryMonitor.swift`
+- `MacMonitorX/Monitors/DiskMonitor.swift`
+- `MacMonitorX/Monitors/NetworkMonitor.swift`
+- `MacMonitorX/Monitors/ProcessMonitor.swift`
+- `Tests/MacMonitorXChecks/main.swift`
 - `docs/architecture.md`
 - `PROJECT_PROGRESS.md`
 - `TODO.md`
@@ -22,8 +26,8 @@ swift run MacMonitorXChecks
 
 ## Unfinished Items
 
-- Start Phase 1 menu bar MVP implementation.
-- Add placeholder metric models if real collectors are not ready yet.
+- Add more check coverage for monitor output bounds.
+- Consider adding debug descriptions without logging sensitive details.
 
 ## Recovery Prompt
 
