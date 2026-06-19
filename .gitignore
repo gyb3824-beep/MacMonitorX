@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Xcode and SwiftPM
+.build/
+DerivedData/
+*.xcuserdata/
+*.xcworkspace/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# App artifacts
+*.app
+*.dSYM
+*.ipa
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.p12
+*.mobileprovision
+secrets/
+
+# Logs and reports with local machine data
+*.log
+diagnostics/
+reports/private/
+
+# Tooling caches
+.swiftpm/
+.cache/
