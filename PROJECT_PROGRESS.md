@@ -2,7 +2,7 @@
 
 ## Current Status
 
-Phase 1 verified: the menu bar app builds with a live system dashboard MVP.
+Phase 2 verified: system monitor modules build and pass portable checks.
 
 ## Completed
 
@@ -14,6 +14,9 @@ Phase 1 verified: the menu bar app builds with a live system dashboard MVP.
 - Added local CPU, memory, disk, network, and process sampling.
 - Added a SwiftUI `MenuBarExtra` label and dashboard window.
 - Verified Phase 1 with `swift build && swift run MacMonitorXChecks`.
+- Added `SystemMonitorService` as the monitor aggregation boundary.
+- Added portable checks for CPU, memory, disk, network, process, and snapshot invariants.
+- Verified Phase 2 with `swift build && swift run MacMonitorXChecks`.
 
 ## Known Issues
 
@@ -30,4 +33,4 @@ swift build && swift run MacMonitorXChecks
 
 ## Latest Commit
 
-`9756e96` - `feat: initial menu bar MVP`
+Pending Phase 2 commit. Previous recorded commit: `9756e96` - `feat: initial menu bar MVP`

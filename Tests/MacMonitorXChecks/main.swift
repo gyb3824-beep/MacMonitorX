@@ -14,4 +14,34 @@ check(AppInfo.minimumMacOS == "14.0", "minimum macOS should be 14.0")
 check(MetricFormatters.percent(42.4) == "42%", "percent should round to nearest integer")
 check(MetricFormatters.byteRate(1024).contains("/s"), "byte rate should include per-second suffix")
 
+let cpuMonitor = CPUMonitor()
+_ = cpuMonitor.sample()
+usleep(100_000)
+let cpu = cpuMonitor.sample()
+check((0...100).contains(cpu.usagePercent), "CPU usage should stay within 0...100")
+
+let memory = MemoryMonitor().sample()
+check(memory.totalBytes > 0, "memory total should be greater than zero")
+check(memory.usedBytes <= memory.totalBytes, "memory used should not exceed total")
+
+let disk = DiskMonitor().sample()
+check(disk.totalBytes > 0, "disk total should be greater than zero")
+check(disk.usedBytes <= disk.totalBytes, "disk used should not exceed total")
+check(disk.freeBytes <= disk.totalBytes, "disk free should not exceed total")
+
+let networkMonitor = NetworkMonitor()
+_ = networkMonitor.sample()
+usleep(100_000)
+let network = networkMonitor.sample()
+check(network.downloadBytesPerSecond >= 0, "download rate should not be negative")
+check(network.uploadBytesPerSecond >= 0, "upload rate should not be negative")
+
+let processes = ProcessMonitor().topProcesses(limit: 5)
+check(processes.count <= 5, "process monitor should respect limit")
+check(processes.allSatisfy { $0.cpuPercent >= 0 }, "process CPU should not be negative")
+check(processes.allSatisfy { $0.memoryBytes > 0 }, "process memory should be positive")
+
+let serviceSnapshot = SystemMonitorService().snapshot(processLimit: 5)
+check(serviceSnapshot.topProcesses.count <= 5, "service snapshot should respect process limit")
+
 print("MacMonitorXChecks passed")

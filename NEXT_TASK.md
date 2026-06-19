@@ -2,16 +2,16 @@
 
 ## Resume Point
 
-Start Phase 2 by hardening monitor modules and adding deterministic checks around formatting and monitor output invariants.
+Start Phase 3 by adding developer resource monitoring for common developer and AI tools plus safe folder-size scanning for cache-heavy directories.
 
 ## Files To Check
 
 - `Package.swift`
-- `MacMonitorX/Monitors/CPUMonitor.swift`
-- `MacMonitorX/Monitors/MemoryMonitor.swift`
-- `MacMonitorX/Monitors/DiskMonitor.swift`
-- `MacMonitorX/Monitors/NetworkMonitor.swift`
 - `MacMonitorX/Monitors/ProcessMonitor.swift`
+- `MacMonitorX/Monitors/DeveloperToolMonitor.swift`
+- `MacMonitorX/Monitors/FolderSizeMonitor.swift`
+- `MacMonitorX/Models/DeveloperResource.swift`
+- `MacMonitorX/Views/DeveloperToolsView.swift`
 - `Tests/MacMonitorXChecks/main.swift`
 - `docs/architecture.md`
 - `PROJECT_PROGRESS.md`
@@ -26,8 +26,9 @@ swift run MacMonitorXChecks
 
 ## Unfinished Items
 
-- Add more check coverage for monitor output bounds.
-- Consider adding debug descriptions without logging sensitive details.
+- Detect VSCode, Xcode, Terminal, Docker, Python, Node, Git, and Ollama by process name.
+- Scan folder sizes under the current user's home directory without reading file contents.
+- Display developer resource data in the dashboard.
 
 ## Recovery Prompt
 

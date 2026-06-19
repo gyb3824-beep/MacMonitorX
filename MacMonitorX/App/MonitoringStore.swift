@@ -5,11 +5,7 @@ import MacMonitorXCore
 final class MonitoringStore: ObservableObject {
     @Published private(set) var snapshot: SystemSnapshot = .empty
 
-    private let cpuMonitor = CPUMonitor()
-    private let memoryMonitor = MemoryMonitor()
-    private let diskMonitor = DiskMonitor()
-    private let networkMonitor = NetworkMonitor()
-    private let processMonitor = ProcessMonitor()
+    private let monitorService = SystemMonitorService()
     private var timer: Timer?
 
     init() {
@@ -27,13 +23,6 @@ final class MonitoringStore: ObservableObject {
     }
 
     func refresh() {
-        snapshot = SystemSnapshot(
-            cpu: cpuMonitor.sample(),
-            memory: memoryMonitor.sample(),
-            disk: diskMonitor.sample(),
-            network: networkMonitor.sample(),
-            topProcesses: processMonitor.topProcesses(limit: 5),
-            capturedAt: Date()
-        )
+        snapshot = monitorService.snapshot(processLimit: 5)
     }
 }

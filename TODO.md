@@ -21,12 +21,12 @@
 
 ## Phase 2: System Monitors
 
-- [ ] Add CPU monitor.
-- [ ] Add memory monitor.
-- [ ] Add disk monitor.
-- [ ] Add network monitor.
-- [ ] Add process monitor.
-- [ ] Add tests or debug logs.
+- [x] Add CPU monitor.
+- [x] Add memory monitor.
+- [x] Add disk monitor.
+- [x] Add network monitor.
+- [x] Add process monitor.
+- [x] Add tests or debug logs.
 - [ ] Commit `feat: add system monitors`.
 
 ## Phase 3: Developer Resource Monitor
