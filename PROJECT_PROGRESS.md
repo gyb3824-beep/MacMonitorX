@@ -30,4 +30,4 @@ swift build && swift run MacMonitorXChecks
 
 ## Latest Commit
 
-Pending Phase 1 commit. Previous recorded commit: `4076315` - `chore: scaffold MacMonitorX project`
+`9756e96` - `feat: initial menu bar MVP`

@@ -17,7 +17,7 @@
 - [x] Show CPU, memory, disk, and network in menu bar.
 - [x] Show dashboard on click.
 - [x] Verify build.
-- [ ] Commit `feat: initial menu bar MVP`.
+- [x] Commit `feat: initial menu bar MVP`.
 
 ## Phase 2: System Monitors
 
