@@ -37,4 +37,4 @@ swift build && swift run MacMonitorXChecks
 
 ## Latest Commit
 
-Pending Phase 3 commit. Previous recorded commit: `ee7f978` - `feat: add system monitors`
+`6a439b4` - `feat: add developer resource monitor`

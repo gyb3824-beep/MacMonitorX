@@ -35,7 +35,7 @@
 - [x] Show CPU and memory for VSCode, Xcode, Terminal, Docker, Python, Node, Git, and Ollama.
 - [x] Scan common cache folders.
 - [x] Ensure suggestions only, no deletion.
-- [ ] Commit `feat: add developer resource monitor`.
+- [x] Commit `feat: add developer resource monitor`.
 
 ## Phase 4: Local AI Performance Analyzer
 
