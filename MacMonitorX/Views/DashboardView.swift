@@ -9,6 +9,7 @@ struct DashboardView: View {
             header
             metricGrid
             processSection
+            DeveloperToolsView(tools: store.snapshot.developerTools, folders: store.snapshot.folderUsages)
             footer
         }
         .frame(width: 460)

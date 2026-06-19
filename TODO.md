@@ -27,14 +27,14 @@
 - [x] Add network monitor.
 - [x] Add process monitor.
 - [x] Add tests or debug logs.
-- [ ] Commit `feat: add system monitors`.
+- [x] Commit `feat: add system monitors`.
 
 ## Phase 3: Developer Resource Monitor
 
-- [ ] Detect developer tool processes.
-- [ ] Show CPU and memory for VSCode, Xcode, Terminal, Docker, Python, Node, Git, and Ollama.
-- [ ] Scan common cache folders.
-- [ ] Ensure suggestions only, no deletion.
+- [x] Detect developer tool processes.
+- [x] Show CPU and memory for VSCode, Xcode, Terminal, Docker, Python, Node, Git, and Ollama.
+- [x] Scan common cache folders.
+- [x] Ensure suggestions only, no deletion.
 - [ ] Commit `feat: add developer resource monitor`.
 
 ## Phase 4: Local AI Performance Analyzer

@@ -71,6 +71,8 @@ public struct SystemSnapshot: Equatable, Sendable {
     public var disk: DiskMetrics
     public var network: NetworkMetrics
     public var topProcesses: [ProcessSample]
+    public var developerTools: [DeveloperToolUsage]
+    public var folderUsages: [FolderUsage]
     public var capturedAt: Date
 
     public init(
@@ -79,6 +81,8 @@ public struct SystemSnapshot: Equatable, Sendable {
         disk: DiskMetrics,
         network: NetworkMetrics,
         topProcesses: [ProcessSample],
+        developerTools: [DeveloperToolUsage] = [],
+        folderUsages: [FolderUsage] = [],
         capturedAt: Date
     ) {
         self.cpu = cpu
@@ -86,6 +90,8 @@ public struct SystemSnapshot: Equatable, Sendable {
         self.disk = disk
         self.network = network
         self.topProcesses = topProcesses
+        self.developerTools = developerTools
+        self.folderUsages = folderUsages
         self.capturedAt = capturedAt
     }
 
@@ -95,6 +101,8 @@ public struct SystemSnapshot: Equatable, Sendable {
         disk: DiskMetrics(usedBytes: 0, totalBytes: 0, freeBytes: 0),
         network: NetworkMetrics(downloadBytesPerSecond: 0, uploadBytesPerSecond: 0),
         topProcesses: [],
+        developerTools: [],
+        folderUsages: [],
         capturedAt: Date()
     )
 }

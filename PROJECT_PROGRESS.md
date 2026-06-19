@@ -2,7 +2,7 @@
 
 ## Current Status
 
-Phase 2 verified: system monitor modules build and pass portable checks.
+Phase 3 verified: developer resource monitoring builds and passes portable checks.
 
 ## Completed
 
@@ -17,6 +17,10 @@ Phase 2 verified: system monitor modules build and pass portable checks.
 - Added `SystemMonitorService` as the monitor aggregation boundary.
 - Added portable checks for CPU, memory, disk, network, process, and snapshot invariants.
 - Verified Phase 2 with `swift build && swift run MacMonitorXChecks`.
+- Added developer tool process aggregation for VSCode, Xcode, Terminal, Docker, Python, Node, Git, and Ollama.
+- Added safe folder-size scanning for common developer cache directories under the current user's home directory.
+- Added dashboard developer resource and cleanup signal section.
+- Verified Phase 3 with `swift build && swift run MacMonitorXChecks`.
 
 ## Known Issues
 
@@ -33,4 +37,4 @@ swift build && swift run MacMonitorXChecks
 
 ## Latest Commit
 
-Pending Phase 2 commit. Previous recorded commit: `9756e96` - `feat: initial menu bar MVP`
+Pending Phase 3 commit. Previous recorded commit: `ee7f978` - `feat: add system monitors`

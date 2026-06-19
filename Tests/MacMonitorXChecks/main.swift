@@ -43,5 +43,10 @@ check(processes.allSatisfy { $0.memoryBytes > 0 }, "process memory should be pos
 
 let serviceSnapshot = SystemMonitorService().snapshot(processLimit: 5)
 check(serviceSnapshot.topProcesses.count <= 5, "service snapshot should respect process limit")
+check(serviceSnapshot.developerTools.count == DeveloperToolKind.allCases.count, "developer tool monitor should report every known tool")
+check(serviceSnapshot.folderUsages.contains { $0.name == "Downloads" }, "folder monitor should include Downloads")
+
+let monitoredFolders = FolderSizeMonitor().monitoredFolders()
+check(monitoredFolders.allSatisfy { $0.url.path.hasPrefix(FileManager.default.homeDirectoryForCurrentUser.path) }, "folder monitor should only build paths under the current home directory")
 
 print("MacMonitorXChecks passed")

@@ -2,16 +2,16 @@
 
 ## Resume Point
 
-Start Phase 3 by adding developer resource monitoring for common developer and AI tools plus safe folder-size scanning for cache-heavy directories.
+Start Phase 4 by adding the local AI performance analyzer, modular rules, severity, bilingual recommendation text, and recommendation cards.
 
 ## Files To Check
 
 - `Package.swift`
-- `MacMonitorX/Monitors/ProcessMonitor.swift`
-- `MacMonitorX/Monitors/DeveloperToolMonitor.swift`
-- `MacMonitorX/Monitors/FolderSizeMonitor.swift`
-- `MacMonitorX/Models/DeveloperResource.swift`
-- `MacMonitorX/Views/DeveloperToolsView.swift`
+- `MacMonitorX/AIAnalyzer/Recommendation.swift`
+- `MacMonitorX/AIAnalyzer/RuleEngine.swift`
+- `MacMonitorX/AIAnalyzer/PerformanceAnalyzer.swift`
+- `MacMonitorX/Views/RecommendationsView.swift`
+- `MacMonitorX/Models/SystemSnapshot.swift`
 - `Tests/MacMonitorXChecks/main.swift`
 - `docs/architecture.md`
 - `PROJECT_PROGRESS.md`
@@ -26,9 +26,9 @@ swift run MacMonitorXChecks
 
 ## Unfinished Items
 
-- Detect VSCode, Xcode, Terminal, Docker, Python, Node, Git, and Ollama by process name.
-- Scan folder sizes under the current user's home directory without reading file contents.
-- Display developer resource data in the dashboard.
+- Generate local English and Chinese recommendations from current metrics.
+- Add severity: low, medium, high.
+- Add Dashboard recommendation cards.
 
 ## Recovery Prompt
 
