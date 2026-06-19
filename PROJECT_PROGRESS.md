@@ -2,7 +2,7 @@
 
 ## Current Status
 
-Phase 5 verified: UI settings and polish build and pass portable checks.
+Phase 6 verified: open source release docs and CI are prepared.
 
 ## Completed
 
@@ -30,6 +30,8 @@ Phase 5 verified: UI settings and polish build and pass portable checks.
 - Added menu bar display item toggles and detailed value toggle.
 - Added local AI analysis toggle and privacy copy.
 - Verified Phase 5 with `swift build && swift run MacMonitorXChecks`.
+- Added GitHub-ready README, MIT License, changelog, contribution guide, privacy doc, roadmap, screenshot placeholders, issue templates, and CI workflow.
+- Verified Phase 6 with `./scripts/release_check.sh`.
 
 ## Known Issues
 
@@ -41,9 +43,9 @@ Phase 5 verified: UI settings and polish build and pass portable checks.
 ## Last Successful Command
 
 ```bash
-swift build && swift run MacMonitorXChecks
+./scripts/release_check.sh
 ```
 
 ## Latest Commit
 
-Pending Phase 5 commit. Previous recorded commit: `647148b` - `feat: add local AI performance analyzer`
+Pending Phase 6 commit. Previous recorded commit: `55600c4` - `style: polish UI and settings`

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Dashboard screenshot placeholder">
+  <rect width="640" height="360" fill="#f6f7f9"/>
+  <rect x="86" y="34" width="468" height="292" rx="18" fill="#ffffff" stroke="#d6dae1"/>
+  <text x="118" y="78" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#111827">MacMonitorX</text>
+  <rect x="118" y="104" width="180" height="72" rx="10" fill="#eef2ff"/>
+  <rect x="318" y="104" width="180" height="72" rx="10" fill="#ecfdf5"/>
+  <rect x="118" y="194" width="380" height="18" rx="9" fill="#d1d5db"/>
+  <rect x="118" y="228" width="320" height="18" rx="9" fill="#d1d5db"/>
+  <rect x="118" y="262" width="350" height="18" rx="9" fill="#d1d5db"/>
+  <text x="118" y="306" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#4b5563">Dashboard screenshot placeholder</text>
+</svg>

@@ -2,20 +2,16 @@
 
 ## Resume Point
 
-Start Phase 6 by preparing open source release docs, GitHub issue templates, CI, privacy policy, roadmap, changelog, contributing guide, and MIT license.
+Start Phase 7 by checking `.gitignore`, scanning for secrets/private files, confirming no build cache or local data is staged, and preparing GitHub remote/push.
 
 ## Files To Check
 
 - `Package.swift`
-- `README.md`
-- `LICENSE`
-- `CHANGELOG.md`
-- `CONTRIBUTING.md`
-- `docs/privacy.md`
-- `docs/roadmap.md`
-- `.github/workflows/ci.yml`
-- `.github/ISSUE_TEMPLATE/bug_report.md`
-- `.github/ISSUE_TEMPLATE/feature_request.md`
+- `.gitignore`
+- `PROJECT_PROGRESS.md`
+- `NEXT_TASK.md`
+- `TODO.md`
+- Git remote configuration
 - `docs/architecture.md`
 - `PROJECT_PROGRESS.md`
 - `TODO.md`
@@ -29,9 +25,10 @@ swift run MacMonitorXChecks
 
 ## Unfinished Items
 
-- Write GitHub-star-friendly README with badges, screenshot placeholders, comparison, installation, roadmap, and privacy.
-- Add MIT License and contribution guide.
-- Add CI using `swift build` and `swift run MacMonitorXChecks`.
+- Run `git status --short`.
+- Run `./scripts/release_check.sh`.
+- Check remote with `git remote -v`.
+- Stop before push if no GitHub remote URL is provided.
 
 ## Recovery Prompt
 

@@ -52,16 +52,16 @@
 - [x] Add settings page.
 - [x] Add privacy copy.
 - [x] Add empty and error states.
-- [ ] Commit `style: polish UI and settings`.
+- [x] Commit `style: polish UI and settings`.
 
 ## Phase 6: Open Source Release Docs
 
-- [ ] Write GitHub-ready README.
-- [ ] Add roadmap.
-- [ ] Add privacy doc.
-- [ ] Add contributing guide.
-- [ ] Add MIT license.
-- [ ] Add GitHub Actions.
+- [x] Write GitHub-ready README.
+- [x] Add roadmap.
+- [x] Add privacy doc.
+- [x] Add contributing guide.
+- [x] Add MIT license.
+- [x] Add GitHub Actions.
 - [ ] Commit `docs: prepare open source release`.
 
 ## Phase 7: GitHub Upload
