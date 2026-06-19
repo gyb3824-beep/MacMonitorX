@@ -2,33 +2,30 @@
 
 ## Resume Point
 
-Start Phase 7 by checking `.gitignore`, scanning for secrets/private files, confirming no build cache or local data is staged, and preparing GitHub remote/push.
+Provide a GitHub repository URL for `MacMonitorX`, then add it as `origin` and push `main`.
 
 ## Files To Check
 
-- `Package.swift`
 - `.gitignore`
 - `PROJECT_PROGRESS.md`
 - `NEXT_TASK.md`
 - `TODO.md`
 - Git remote configuration
-- `docs/architecture.md`
-- `PROJECT_PROGRESS.md`
-- `TODO.md`
 
 ## Commands
 
 ```bash
-swift build
-swift run MacMonitorXChecks
+git status --short
+git remote -v
+git remote add origin <GITHUB_REPO_URL>
+git push -u origin main
 ```
 
 ## Unfinished Items
 
-- Run `git status --short`.
-- Run `./scripts/release_check.sh`.
-- Check remote with `git remote -v`.
-- Stop before push if no GitHub remote URL is provided.
+- GitHub remote URL is not configured.
+- `gh` CLI is unavailable in this environment.
+- Do not push until the remote is explicitly provided or an authenticated GitHub method is available.
 
 ## Recovery Prompt
 

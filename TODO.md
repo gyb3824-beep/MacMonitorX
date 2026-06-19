@@ -62,12 +62,15 @@
 - [x] Add contributing guide.
 - [x] Add MIT license.
 - [x] Add GitHub Actions.
-- [ ] Commit `docs: prepare open source release`.
+- [x] Commit `docs: prepare open source release`.
 
 ## Phase 7: GitHub Upload
 
-- [ ] Check `.gitignore`.
-- [ ] Run sensitive information scan.
-- [ ] Confirm no private files are staged.
+- [x] Check `.gitignore`.
+- [x] Run sensitive information scan.
+- [x] Confirm no private files are staged.
+- [x] Initialize git.
+- [x] Create `main` branch.
+- [x] Commit local source and docs.
 - [ ] Add remote when repository URL is available.
 - [ ] Push to GitHub.

@@ -2,7 +2,7 @@
 
 ## Current Status
 
-Phase 6 verified: open source release docs and CI are prepared.
+Phase 7 handoff: repository is ready for GitHub remote configuration and push.
 
 ## Completed
 
@@ -32,6 +32,10 @@ Phase 6 verified: open source release docs and CI are prepared.
 - Verified Phase 5 with `swift build && swift run MacMonitorXChecks`.
 - Added GitHub-ready README, MIT License, changelog, contribution guide, privacy doc, roadmap, screenshot placeholders, issue templates, and CI workflow.
 - Verified Phase 6 with `./scripts/release_check.sh`.
+- Completed local Git initialization on `main`.
+- Prepared GitHub release materials.
+- Completed `.gitignore`, tracked-file, and sensitive pattern checks.
+- Push is blocked until a GitHub remote URL is provided or `gh` is installed/authenticated.
 
 ## Known Issues
 
@@ -39,6 +43,7 @@ Phase 6 verified: open source release docs and CI are prepared.
 - GitHub CLI `gh` is not installed, so repository creation/push will require a remote URL or another authenticated method later.
 - This toolchain does not expose `XCTest` or Swift `Testing`, so the project uses `MacMonitorXChecks` as a portable executable check target.
 - Network rate is zero on the first sample because it needs a previous byte counter sample.
+- No GitHub remote is configured yet.
 
 ## Last Successful Command
 
@@ -48,4 +53,4 @@ Phase 6 verified: open source release docs and CI are prepared.
 
 ## Latest Commit
 
-Pending Phase 6 commit. Previous recorded commit: `55600c4` - `style: polish UI and settings`
+`114f07d` - `docs: prepare open source release`
