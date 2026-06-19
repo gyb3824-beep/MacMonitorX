@@ -36,6 +36,7 @@ Phase 7 handoff: repository is ready for GitHub remote configuration and push.
 - Prepared GitHub release materials.
 - Completed `.gitignore`, tracked-file, and sensitive pattern checks.
 - Push is blocked until a GitHub remote URL is provided or `gh` is installed/authenticated.
+- Added local `.app` packaging scripts after discovering that `swift run` launches a raw executable, which can make menu bar display confusing for users.
 
 ## Known Issues
 

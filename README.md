@@ -56,11 +56,12 @@ MacMonitorX is currently source-first.
 ```bash
 git clone https://github.com/YOUR_ACCOUNT/MacMonitorX.git
 cd MacMonitorX
-swift build
-swift run MacMonitorX
+./scripts/run_app.sh
 ```
 
-For the best app experience, open the package in Xcode on macOS 14 or newer and run the `MacMonitorX` executable target.
+`swift run MacMonitorX` builds and launches the raw executable, but menu bar apps are more reliable when launched as a `.app` bundle. `./scripts/run_app.sh` creates `.build/MacMonitorX.app` and opens it.
+
+For the best development experience, open the package in Xcode on macOS 14 or newer and run the `MacMonitorX` executable target.
 
 ## Build From Source
 
@@ -77,6 +78,7 @@ Commands:
 ./scripts/build.sh
 ./scripts/test.sh
 ./scripts/release_check.sh
+./scripts/package_app.sh release
 ```
 
 This repository uses `MacMonitorXChecks`, a portable executable check target, because some Command Line Tools environments do not expose `XCTest` or Swift `Testing`.

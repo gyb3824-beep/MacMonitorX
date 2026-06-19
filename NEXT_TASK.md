@@ -2,7 +2,7 @@
 
 ## Resume Point
 
-Provide a GitHub repository URL for `MacMonitorX`, then add it as `origin` and push `main`.
+If users report no menu bar item after `swift run`, instruct them to launch the packaged app with `./scripts/run_app.sh`.
 
 ## Files To Check
 
@@ -10,22 +10,21 @@ Provide a GitHub repository URL for `MacMonitorX`, then add it as `origin` and p
 - `PROJECT_PROGRESS.md`
 - `NEXT_TASK.md`
 - `TODO.md`
-- Git remote configuration
+- `scripts/package_app.sh`
+- `scripts/run_app.sh`
+- `README.md`
 
 ## Commands
 
 ```bash
-git status --short
-git remote -v
-git remote add origin <GITHUB_REPO_URL>
-git push -u origin main
+./scripts/run_app.sh
+open .build/MacMonitorX.app
 ```
 
 ## Unfinished Items
 
-- GitHub remote URL is not configured.
-- `gh` CLI is unavailable in this environment.
-- Do not push until the remote is explicitly provided or an authenticated GitHub method is available.
+- The package script creates an unsigned local app bundle.
+- Future release work should add signing, notarization, and a `.dmg`.
 
 ## Recovery Prompt
 
