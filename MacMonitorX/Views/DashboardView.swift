@@ -3,17 +3,37 @@ import SwiftUI
 
 struct DashboardView: View {
     @EnvironmentObject private var store: MonitoringStore
+    @EnvironmentObject private var settings: SettingsStore
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             header
-            metricGrid
-            processSection
-            DeveloperToolsView(tools: store.snapshot.developerTools, folders: store.snapshot.folderUsages)
-            RecommendationsView(recommendations: store.recommendations)
+            TabView {
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 14) {
+                        metricGrid
+                        processSection
+                        DeveloperToolsView(tools: store.snapshot.developerTools, folders: store.snapshot.folderUsages)
+                        if settings.enableAIAnalysis {
+                            RecommendationsView(recommendations: store.recommendations)
+                        }
+                    }
+                    .padding(.trailing, 4)
+                }
+                .tabItem {
+                    Label("Monitor", systemImage: "gauge.with.dots.needle.bottom.50percent")
+                }
+
+                SettingsView()
+                    .environmentObject(settings)
+                    .tabItem {
+                        Label("Settings", systemImage: "gearshape")
+                    }
+            }
+            .frame(height: 580)
             footer
         }
-        .frame(width: 460)
+        .frame(width: 500)
         .padding(18)
     }
 

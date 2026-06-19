@@ -2,7 +2,7 @@
 
 ## Current Status
 
-Phase 4 verified: local AI performance analyzer builds and passes portable checks.
+Phase 5 verified: UI settings and polish build and pass portable checks.
 
 ## Completed
 
@@ -25,6 +25,11 @@ Phase 4 verified: local AI performance analyzer builds and passes portable check
 - Added bilingual English/Chinese recommendation text and actions.
 - Added recommendation cards to the dashboard.
 - Verified Phase 4 with `swift build && swift run MacMonitorXChecks`.
+- Added settings store and settings page.
+- Added refresh interval controls for 1s, 2s, and 5s.
+- Added menu bar display item toggles and detailed value toggle.
+- Added local AI analysis toggle and privacy copy.
+- Verified Phase 5 with `swift build && swift run MacMonitorXChecks`.
 
 ## Known Issues
 
@@ -41,4 +46,4 @@ swift build && swift run MacMonitorXChecks
 
 ## Latest Commit
 
-Pending Phase 4 commit. Previous recorded commit: `6a439b4` - `feat: add developer resource monitor`
+Pending Phase 5 commit. Previous recorded commit: `647148b` - `feat: add local AI performance analyzer`

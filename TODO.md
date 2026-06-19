@@ -43,15 +43,15 @@
 - [x] Generate English and Chinese recommendations.
 - [x] Add severity.
 - [x] Add recommendation cards.
-- [ ] Commit `feat: add local AI performance analyzer`.
+- [x] Commit `feat: add local AI performance analyzer`.
 
 ## Phase 5: UI And Settings Polish
 
-- [ ] Polish UI.
-- [ ] Add icons.
-- [ ] Add settings page.
-- [ ] Add privacy copy.
-- [ ] Add empty and error states.
+- [x] Polish UI.
+- [x] Add icons.
+- [x] Add settings page.
+- [x] Add privacy copy.
+- [x] Add empty and error states.
 - [ ] Commit `style: polish UI and settings`.
 
 ## Phase 6: Open Source Release Docs

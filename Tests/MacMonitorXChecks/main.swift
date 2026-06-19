@@ -11,6 +11,8 @@ func check(_ condition: @autoclosure () -> Bool, _ message: String) {
 
 check(AppInfo.name == "MacMonitorX", "app name should be MacMonitorX")
 check(AppInfo.minimumMacOS == "14.0", "minimum macOS should be 14.0")
+check(RefreshIntervalOption.allCases.map(\.rawValue) == [1, 2, 5], "settings should support 1s, 2s, and 5s refresh intervals")
+check(AppSettingsDefaults.enableAIAnalysis, "AI analysis should default to enabled")
 check(MetricFormatters.percent(42.4) == "42%", "percent should round to nearest integer")
 check(MetricFormatters.byteRate(1024).contains("/s"), "byte rate should include per-second suffix")
 

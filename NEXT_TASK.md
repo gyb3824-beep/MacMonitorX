@@ -2,17 +2,20 @@
 
 ## Resume Point
 
-Start Phase 5 by polishing UI, adding settings controls, privacy copy, empty/error states, and launch-at-login setting surface.
+Start Phase 6 by preparing open source release docs, GitHub issue templates, CI, privacy policy, roadmap, changelog, contributing guide, and MIT license.
 
 ## Files To Check
 
 - `Package.swift`
-- `MacMonitorX/Models/AppSettings.swift`
-- `MacMonitorX/Views/SettingsView.swift`
-- `MacMonitorX/Views/DashboardView.swift`
-- `MacMonitorX/Views/MenuBarLabelView.swift`
-- `MacMonitorX/App/MonitoringStore.swift`
-- `Tests/MacMonitorXChecks/main.swift`
+- `README.md`
+- `LICENSE`
+- `CHANGELOG.md`
+- `CONTRIBUTING.md`
+- `docs/privacy.md`
+- `docs/roadmap.md`
+- `.github/workflows/ci.yml`
+- `.github/ISSUE_TEMPLATE/bug_report.md`
+- `.github/ISSUE_TEMPLATE/feature_request.md`
 - `docs/architecture.md`
 - `PROJECT_PROGRESS.md`
 - `TODO.md`
@@ -26,10 +29,9 @@ swift run MacMonitorXChecks
 
 ## Unfinished Items
 
-- Add refresh interval choices: 1s, 2s, 5s.
-- Add menu bar display item toggles.
-- Add AI analysis enable toggle.
-- Add launch-at-login UI with honest unsupported/package limitations if needed.
+- Write GitHub-star-friendly README with badges, screenshot placeholders, comparison, installation, roadmap, and privacy.
+- Add MIT License and contribution guide.
+- Add CI using `swift build` and `swift run MacMonitorXChecks`.
 
 ## Recovery Prompt
 
