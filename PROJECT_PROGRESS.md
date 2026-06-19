@@ -2,7 +2,7 @@
 
 ## Current Status
 
-Phase 3 verified: developer resource monitoring builds and passes portable checks.
+Phase 4 verified: local AI performance analyzer builds and passes portable checks.
 
 ## Completed
 
@@ -21,6 +21,10 @@ Phase 3 verified: developer resource monitoring builds and passes portable check
 - Added safe folder-size scanning for common developer cache directories under the current user's home directory.
 - Added dashboard developer resource and cleanup signal section.
 - Verified Phase 3 with `swift build && swift run MacMonitorXChecks`.
+- Added local modular rule engine with severity levels.
+- Added bilingual English/Chinese recommendation text and actions.
+- Added recommendation cards to the dashboard.
+- Verified Phase 4 with `swift build && swift run MacMonitorXChecks`.
 
 ## Known Issues
 
@@ -37,4 +41,4 @@ swift build && swift run MacMonitorXChecks
 
 ## Latest Commit
 
-`6a439b4` - `feat: add developer resource monitor`
+Pending Phase 4 commit. Previous recorded commit: `6a439b4` - `feat: add developer resource monitor`

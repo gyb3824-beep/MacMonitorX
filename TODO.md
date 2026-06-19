@@ -39,10 +39,10 @@
 
 ## Phase 4: Local AI Performance Analyzer
 
-- [ ] Add local rule engine.
-- [ ] Generate English and Chinese recommendations.
-- [ ] Add severity.
-- [ ] Add recommendation cards.
+- [x] Add local rule engine.
+- [x] Generate English and Chinese recommendations.
+- [x] Add severity.
+- [x] Add recommendation cards.
 - [ ] Commit `feat: add local AI performance analyzer`.
 
 ## Phase 5: UI And Settings Polish

@@ -2,16 +2,16 @@
 
 ## Resume Point
 
-Start Phase 4 by adding the local AI performance analyzer, modular rules, severity, bilingual recommendation text, and recommendation cards.
+Start Phase 5 by polishing UI, adding settings controls, privacy copy, empty/error states, and launch-at-login setting surface.
 
 ## Files To Check
 
 - `Package.swift`
-- `MacMonitorX/AIAnalyzer/Recommendation.swift`
-- `MacMonitorX/AIAnalyzer/RuleEngine.swift`
-- `MacMonitorX/AIAnalyzer/PerformanceAnalyzer.swift`
-- `MacMonitorX/Views/RecommendationsView.swift`
-- `MacMonitorX/Models/SystemSnapshot.swift`
+- `MacMonitorX/Models/AppSettings.swift`
+- `MacMonitorX/Views/SettingsView.swift`
+- `MacMonitorX/Views/DashboardView.swift`
+- `MacMonitorX/Views/MenuBarLabelView.swift`
+- `MacMonitorX/App/MonitoringStore.swift`
 - `Tests/MacMonitorXChecks/main.swift`
 - `docs/architecture.md`
 - `PROJECT_PROGRESS.md`
@@ -26,9 +26,10 @@ swift run MacMonitorXChecks
 
 ## Unfinished Items
 
-- Generate local English and Chinese recommendations from current metrics.
-- Add severity: low, medium, high.
-- Add Dashboard recommendation cards.
+- Add refresh interval choices: 1s, 2s, 5s.
+- Add menu bar display item toggles.
+- Add AI analysis enable toggle.
+- Add launch-at-login UI with honest unsupported/package limitations if needed.
 
 ## Recovery Prompt
 

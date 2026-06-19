@@ -49,4 +49,28 @@ check(serviceSnapshot.folderUsages.contains { $0.name == "Downloads" }, "folder 
 let monitoredFolders = FolderSizeMonitor().monitoredFolders()
 check(monitoredFolders.allSatisfy { $0.url.path.hasPrefix(FileManager.default.homeDirectoryForCurrentUser.path) }, "folder monitor should only build paths under the current home directory")
 
+let syntheticSnapshot = SystemSnapshot(
+    cpu: CPUMetrics(usagePercent: 91),
+    memory: MemoryMetrics(usedBytes: 9_200_000_000, totalBytes: 10_000_000_000),
+    disk: DiskMetrics(usedBytes: 920_000_000_000, totalBytes: 1_000_000_000_000, freeBytes: 80_000_000_000),
+    network: NetworkMetrics(downloadBytesPerSecond: 0, uploadBytesPerSecond: 0),
+    topProcesses: [
+        ProcessSample(pid: 10, name: "Google Chrome", cpuPercent: 2, memoryBytes: 3_000_000_000)
+    ],
+    developerTools: [
+        DeveloperToolUsage(kind: .python, processCount: 1, cpuPercent: 44, memoryBytes: 2_500_000_000),
+        DeveloperToolUsage(kind: .docker, processCount: 1, cpuPercent: 12, memoryBytes: 500_000_000)
+    ],
+    folderUsages: [
+        FolderUsage(name: "Xcode DerivedData", path: "/tmp/DerivedData", bytes: 9_000_000_000, isAccessible: true)
+    ],
+    capturedAt: Date()
+)
+let recommendations = PerformanceAnalyzer().recommendations(for: syntheticSnapshot)
+check(recommendations.contains { $0.id == "high-cpu" }, "analyzer should flag high CPU")
+check(recommendations.contains { $0.id == "memory-pressure" }, "analyzer should flag memory pressure")
+check(recommendations.contains { $0.id == "low-disk" }, "analyzer should flag low disk")
+check(recommendations.contains { $0.id == "python-heavy" }, "analyzer should flag heavy Python workloads")
+check(recommendations.allSatisfy { !$0.titleZH.isEmpty && !$0.actionEN.isEmpty }, "recommendations should include bilingual actionable text")
+
 print("MacMonitorXChecks passed")
